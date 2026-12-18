@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @sunnykadam
-- 👀 I’m interested in Data Science
-- 🌱 I’m currently learning Python
+- 👀 I’m interested in Generative AI
+- 🌱 I’m currently learning AI
 - 💞️ I’m looking to collaborate on ...
 - 📫 How to reach me @sunnykadam
 
